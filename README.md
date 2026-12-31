@@ -1,10 +1,9 @@
 # Computer Virtualization | ITNW 1313
 
 **Nichelle Graf**  
-Bachelor of Applied Technology — Applied AI & Robotics  
+Bachelor of Applied Technology — AI & Robotics  
 Houston City College | Fall 2025  
-**Course Status:** Completed
-
+**Instructor:** 
 ---
 
 ## About This Repository
@@ -26,7 +25,7 @@ computing, enterprise IT, software development, and artificial
 intelligence infrastructure.
 
 This repository serves as both an academic record and part
-of my professional AI & Robotics portfolio.
+of my AI & Robotics portfolio.
 
 ---
 
@@ -126,18 +125,15 @@ virtualized computing environments.
 
 ## Coursework & Laboratory Activities
 
-| Topic | Technical Focus | Documentation |
-|-------|-----------------|---------------|
-| Virtualization Fundamentals | Hypervisors, virtual machines, host and guest systems | To be added |
+| Topic | Technical Focus | 
+|-------|-----------------|
+| Virtualization Fundamentals | Hypervisors, virtual machines, host and guest systems |
 | Virtual Machine Setup | VM creation and configuration | To be added |
-| Operating System Installation | Installing and configuring guest operating systems | To be added |
-| Resource Management | CPU, memory, storage, and virtual hardware | To be added |
-| Virtual Networking | Network configuration and connectivity concepts | To be added |
-| Virtual Infrastructure | Virtual environments and management platforms | To be added |
-| Troubleshooting | Identifying and resolving virtualization issues | To be added |
-
-*Completed laboratory exercises and supporting documentation
-will be added as original files are organized.*
+| Operating System Installation | Installing and configuring guest operating systems | 
+| Resource Management | CPU, memory, storage, and virtual hardware | 
+| Virtual Networking | Network configuration and connectivity concepts | 
+| Virtual Infrastructure | Virtual environments and management platforms | 
+| Troubleshooting | Identifying and resolving virtualization issues | 
 
 ---
 
@@ -268,7 +264,7 @@ cloud computing, and enterprise technology systems.
 
 ## Repository Organization
 
-As coursework is added, this repository will be organized
+This repository will be organized
 using the following structure:
 
 ```text
@@ -286,9 +282,6 @@ ComputerVirtualization-ITNW1313/
 │
 └── Reflections/
 ```
-
-*Folders will be created as relevant coursework
-and documentation are added.*
 
 ---
 
@@ -309,4 +302,4 @@ and documentation are added.*
 ---
 
 *Completed Fall 2025 | Houston City College*  
-*Bachelor of Applied Technology — Applied AI & Robotics*
+*Bachelor of Applied Technology — AI & Robotics*
