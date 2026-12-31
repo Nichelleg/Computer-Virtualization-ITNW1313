@@ -1,9 +1,9 @@
 # Computer Virtualization | ITNW 1313
 
-**Nichelle Graf**  
-Bachelor of Applied Technology — AI & Robotics  
-Houston City College | Fall 2025  
-**Instructor:** 
+#### **Nichelle Graf**  
+#### Bachelor of Applied Technology — AI & Robotics  
+#### Houston City College | Fall 2025  
+#### **Instructor:** 
 ---
 
 ## About This Repository
