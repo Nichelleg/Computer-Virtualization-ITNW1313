@@ -3,7 +3,6 @@
 #### **Nichelle Graf**  
 #### Bachelor of Applied Technology — AI & Robotics  
 #### Houston City College | Fall 2025  
-#### **Instructor:** 
 ---
 
 ## About This Repository
@@ -73,9 +72,6 @@ of my AI & Robotics portfolio.
 - Virtualization troubleshooting
 - Resource monitoring
 - Infrastructure security considerations
-
-*Specific lab implementations and configuration details
-will be added as original coursework is reviewed.*
 
 ---
 
